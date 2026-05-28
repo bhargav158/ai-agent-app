@@ -60,7 +60,7 @@ class TaskAgent:
 
             # Call Groq API
             response = self.client.chat.completions.create(
-                model="llama3-groq-70b-8192-tool-use-preview",
+                model="llama-3.1-8b-instant",
                 messages=self.messages,
                 tools=GROQ_TOOLS,
                 tool_choice="auto",
